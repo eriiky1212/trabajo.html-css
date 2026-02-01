@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovaWeb Studio | Presupuesto</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container navbar">
+    <a href="index.html" class="brand">
+      <img src="assets/img/logo.png" alt="Logo NovaWeb Studio">
+      <span>NovaWeb Studio</span>
+    </a>
+
+    <nav class="menu" aria-label="Navegación principal">
+      <a href="index.html">Inicio</a>
+      <a href="portafolio.html">Portafolio</a>
+      <a class="active" href="presupuesto.html">Presupuesto</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="section panel">
+    <h1>Solicitar presupuesto</h1>
+    <p class="small">Rellena el formulario y nos pondremos en contacto contigo.</p>
+
+    <!-- Validación HTML5: required + type -->
+    <form class="form" action="#" method="post">
+      <div class="field">
+        <label for="nombre">Nombre</label>
+        <input id="nombre" name="nombre" type="text" required placeholder="Tu nombre">
+      </div>
+
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required placeholder="tuemail@ejemplo.com">
+      </div>
+
+      <div class="field">
+        <label for="telefono">Teléfono</label>
+        <input id="telefono" name="telefono" type="tel" required placeholder="600 123 456" pattern="[0-9\s+]{9,}">
+      </div>
+
+      <div class="field">
+        <label for="info">Solicite más información</label>
+        <textarea id="info" name="info" required placeholder="Cuéntanos qué necesitas..."></textarea>
+      </div>
+
+      <div class="checkline">
+        <input id="privacidad" name="privacidad" type="checkbox" required>
+        <label for="privacidad">Acepto la Política de privacidad</label>
+      </div>
+
+      <button class="btn" type="submit">Enviar</button>
+
+      <p class="note">* Todos los campos son obligatorios y debes aceptar la política de privacidad.</p>
+    </form>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <small>© 2026 NovaWeb Studio · Aviso legal</small>
+    <div class="social">
+      <a href="https://instagram.com" target="_blank" rel="noopener">IG</a>
+      <a href="https://facebook.com" target="_blank" rel="noopener">FB</a>
+      <a href="https://linkedin.com" target="_blank" rel="noopener">IN</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
