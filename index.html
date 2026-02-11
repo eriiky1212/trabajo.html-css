@@ -1,62 +1,76 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>NovaWeb Studio | Inicio</title>
-  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="./assets/css/styles.css" />
 </head>
 <body>
-
-<header class="header">
+<header class="topbar">
   <div class="container navbar">
-    <a href="index.html" class="brand">
-      <img src="assets/img/logo.png" alt="Logo NovaWeb Studio">
+    <a class="brand" href="./index.html">
+      <img src="./assets/img/logo.png" alt="Logo NovaWeb Studio" width="36" height="36">
       <span>NovaWeb Studio</span>
     </a>
 
-    <nav class="menu" aria-label="Navegación principal">
-      <a class="active" href="index.html">Inicio</a>
-      <a href="portafolio.html">Portafolio</a>
-      <a href="presupuesto.html">Presupuesto</a>
-      <a href="contacto.html">Contacto</a>
+    <nav class="nav" aria-label="Navegación principal">
+      <a class="active" href="./index.html">Inicio</a>
+      <a href="./views/galeria.html">Galería</a>
+      <a href="./views/presupuesto.html">Presupuesto</a>
+      <a href="./views/contacto.html">Contacto</a>
     </nav>
   </div>
 </header>
 
 <main class="container">
-
-  <section class="section panel">
+  <!-- Sección 1 -->
+  <section class="panel">
     <h1>Bienvenida</h1>
-    <p class="small">Web ficticia creada para el Trabajo Final de HTML y CSS.</p>
+    <p>Proyecto final de JavaScript Avanzado: AJAX, DOM, validación y funcionalidades dinámicas.</p>
   </section>
 
-  <section class="section panel">
+  <!-- Sección 2 -->
+  <section class="panel">
     <h2>Servicios</h2>
-    <div class="cards">
-      <div class="card">Diseño web moderno</div>
-      <div class="card">Portafolio profesional</div>
-      <div class="card">Formularios HTML5</div>
+    <div class="grid-3">
+      <article class="card"><h3>Diseño web</h3><p>Maquetación moderna y responsive.</p></article>
+      <article class="card"><h3>Aplicaciones</h3><p>Interacción con DOM y lógica en JS.</p></article>
+      <article class="card"><h3>Optimización</h3><p>Validación y UX de formularios.</p></article>
     </div>
   </section>
 
-  <section class="section panel">
-    <h2>Por qué elegirnos</h2>
-    <p>Estructura real, código limpio y validación HTML5.</p>
+  <!-- Sección 3 -->
+  <section class="panel">
+    <h2>Proceso</h2>
+    <div class="steps-grid">
+      <div class="step"><span class="step-n">1</span><p>Leer requisitos y planificar estructura.</p></div>
+      <div class="step"><span class="step-n">2</span><p>Implementar AJAX + DOM.</p></div>
+      <div class="step"><span class="step-n">3</span><p>Validación y cálculo dinámico.</p></div>
+      <div class="step"><span class="step-n">4</span><p>Publicar en GitHub Pages.</p></div>
+    </div>
   </section>
 
+  
+  <!-- Sección 4 (AJAX) -->
+  <section class="panel">
+    <h2>Noticias</h2>
+    <p id="newsStatus" class="status" aria-live="polite">Cargando…</p>
+    <div id="news" class="news"></div>
+  </section>
 </main>
 
 <footer class="footer">
-  <div class="container footer-grid">
-    <small>© 2026 NovaWeb Studio · Aviso legal</small>
-    <div class="social" aria-label="Redes sociales">
-      <a href="https://instagram.com" target="_blank" rel="noopener">IG</a>
-      <a href="https://facebook.com" target="_blank" rel="noopener">FB</a>
-      <a href="https://linkedin.com" target="_blank" rel="noopener">IN</a>
-    </div>
+  <div class="container footer-row">
+    <p>© 2026 NovaWeb Studio · Calle Ejemplo 123, Girona · <a href="#" aria-label="Aviso legal">Aviso legal</a></p>
+    <p class="social">
+      <a href="https://instagram.com" target="_blank" rel="noreferrer">IG</a>
+      <a href="https://facebook.com" target="_blank" rel="noreferrer">FB</a>
+      <a href="https://linkedin.com" target="_blank" rel="noreferrer">IN</a>
+    </p>
   </div>
 </footer>
 
+<script src="./assets/js/noticias.js" defer></script>
 </body>
 </html>
